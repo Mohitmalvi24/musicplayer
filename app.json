@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "musicplayer",
-    "slug": "musicplayer",
+    "slug": "musicapk",
     "scheme": "musicapk",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -15,7 +15,7 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.mohit24.musicplayer"
+      "bundleIdentifier": "com.mohit24.musicapk"
     },
     "android": {
       "adaptiveIcon": {
